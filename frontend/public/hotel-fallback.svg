@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#EFF6FF"/>
+  <rect x="260" y="140" width="280" height="230" rx="14" fill="#172554"/>
+  <rect x="295" y="175" width="46" height="40" rx="4" fill="#F97316"/>
+  <rect x="377" y="175" width="46" height="40" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="459" y="175" width="46" height="40" rx="4" fill="#F97316"/>
+  <rect x="295" y="238" width="46" height="40" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="377" y="238" width="46" height="40" rx="4" fill="#F97316"/>
+  <rect x="459" y="238" width="46" height="40" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="370" y="302" width="60" height="68" rx="6" fill="#F8FAFC"/>
+  <text x="400" y="425" text-anchor="middle" fill="#172554" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Hotel Finder Stay</text>
+  <text x="400" y="456" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="16">Preview unavailable — property photo</text>
+</svg>

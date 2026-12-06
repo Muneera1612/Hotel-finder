@@ -1,0 +1,161 @@
+.listing-page-banner {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding-block: 1.15rem;
+  border-bottom: 3px solid var(--color-secondary);
+}
+
+.listing-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.listing-banner-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.breadcrumb-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb-nav--light { color: #cbd5e1; }
+.breadcrumb-nav a:hover { color: var(--color-secondary); text-decoration: underline; }
+.breadcrumb-nav span[aria-current="page"] { color: var(--color-text); font-weight: 600; }
+.breadcrumb-nav--light span[aria-current="page"] { color: #ffffff; }
+
+.listing-inline-search {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  background-color: var(--color-surface);
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.inline-search-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inline-search-icon {
+  position: absolute;
+  left: 0.75rem;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.inline-search-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.45rem 0.75rem 0.45rem 2.25rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 0.92rem;
+}
+
+.inline-search-btn {
+  min-height: 40px;
+  padding-inline: 1.2rem;
+}
+
+.listing-workspace { padding-block: 1.5rem 2rem; }
+.mobile-listing-controls { display: none; margin-bottom: 1rem; }
+
+.listing-2col-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: start;
+}
+
+.listing-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.listing-results-title h2 { font-size: 1.25rem; font-weight: 800; color: var(--color-primary); }
+.listing-count-text { font-size: 0.875rem; color: var(--color-text-muted); font-weight: 500; margin-top: 0.15rem; }
+.listing-sort-wrap { display: flex; align-items: center; gap: 0.5rem; }
+.sort-label { font-size: 0.85rem; font-weight: 600; color: var(--color-text-muted); }
+
+.sort-select {
+  min-height: 38px;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.listing-cards-stack { display: flex; flex-direction: column; gap: 1rem; }
+
+.hotel-card-skeleton {
+  height: 175px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(90deg, #f8fafc 25%, #e2e8f0 50%, #f8fafc 75%);
+  background-size: 200% 100%;
+}
+
+.empty-results-card {
+  background-color: var(--color-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.empty-icon { color: var(--color-text-muted); }
+.empty-results-card h3 { font-size: 1.15rem; color: var(--color-primary); }
+.empty-results-card p { color: var(--color-text-muted); font-size: 0.92rem; max-width: 420px; }
+
+.listing-error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-danger-soft);
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 880px) {
+  .listing-inline-search { grid-template-columns: 1fr; }
+  .mobile-listing-controls { display: flex; }
+  .listing-2col-grid { grid-template-columns: 1fr; }
+  .listing-sidebar-col { display: none; }
+  .listing-sidebar-col.is-mobile-open { display: block; }
+}

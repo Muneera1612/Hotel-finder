@@ -1,0 +1,14 @@
+.site-footer {
+  background-color: var(--color-primary);
+  color: #e2e8f0;
+  margin-top: 2.5rem;
+  border-top: 3px solid var(--color-secondary);
+}
+
+.site-footer-inner {
+  padding-block: 1.15rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #e2e8f0;
+}

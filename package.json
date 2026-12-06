@@ -1,0 +1,15 @@
+{
+  "name": "hotel-finder-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hotel Finder - Complete Hotel Listing & Management Application",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently -n API,WEB -c blue,orange \"npm --prefix backend run start\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
