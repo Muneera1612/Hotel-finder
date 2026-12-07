@@ -2,11 +2,6 @@
 
 A Full-Stack hotel lidting app:React + Redux frontend, Node.js + Express + PostgreSQL backend.
 
-Live demo
-Frontend: https://react-project-chi-eosin.vercel.app
-API: https://hotel-api-97uc.onrender.com/api/hotels
-The backend is on a free plan and sleeps when idle, so the first load can take up to a minute.
-
 Features
 Add / Edit hotel with one reusable form(image upload with preview, validation)
 Card-based hotel list with search by title, price range filter and pagination
